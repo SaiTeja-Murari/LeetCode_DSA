@@ -19,6 +19,7 @@
 | [0206-reverse-linked-list](https://github.com/SaiTeja-Murari/LeetCode_DSA/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/SaiTeja-Murari/LeetCode_DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/SaiTeja-Murari/LeetCode_DSA/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SaiTeja-Murari/LeetCode_DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Design
 |  |
 | ------- |
@@ -37,4 +38,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SaiTeja-Murari/LeetCode_DSA/tree/master/0141-linked-list-cycle) |
+## Math
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SaiTeja-Murari/LeetCode_DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
